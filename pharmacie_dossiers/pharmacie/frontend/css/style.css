@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #123B5D;
+    --secondary: #087E8B;
+    --accent: #19B6A4;
+    --background: #F3F7FA;
+    --white: #FFFFFF;
+    --text: #263746;
+    --muted: #758596;
+    --border: #E3EAF0;
+    --danger: #D9534F;
+    --success: #16865B;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+nav {
+    min-height: 75px;
+    background: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 6%;
+    box-shadow: 0 4px 15px rgba(18, 59, 93, 0.15);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #5FE0CF;
+}
+
+nav form {
+    margin-left: auto;
+}
+
+main {
+    width: 90%;
+    max-width: 1350px;
+    margin: 40px auto;
+    min-height: 65vh;
+}
+
+h1 {
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: var(--primary);
+    font-size: 21px;
+    margin: 30px 0 18px;
+}
+
+h3 {
+    color: var(--primary);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.page-container {
+    width: 100%;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 20px rgba(20, 50, 80, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(20, 50, 80, 0.10);
+}
+
+.card h3 {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.card p {
+    color: var(--secondary);
+    font-size: 29px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+a {
+    color: var(--secondary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card a {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    margin-top: 12px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: var(--secondary);
+}
+
+button {
+    border: none;
+    background: var(--secondary);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--primary);
+    transform: translateY(-1px);
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-top: 7px;
+    font-family: inherit;
+    outline: none;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(25, 182, 164, 0.12);
+}
+
+label {
+    display: block;
+    margin: 15px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 4px 18px rgba(20, 50, 80, 0.04);
+}
+
+th {
+    background: var(--primary);
+    color: white;
+    text-align: left;
+    padding: 16px;
+    font-size: 13px;
+}
+
+td {
+    padding: 15px 16px;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+tr:hover td {
+    background: #F4FAFB;
+}
+
+.vente-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    margin: 25px 0;
+}
+
+.success {
+    background: #E7F7EF;
+    color: var(--success);
+    padding: 14px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.erreur {
+    background: #FCECEC;
+    color: var(--danger);
+    padding: 14px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--primary);
+    color: white;
+    margin-top: 50px;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav form {
+        margin-left: 0;
+    }
+
+    main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .vente-section {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
