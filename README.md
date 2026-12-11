@@ -4,4 +4,4 @@ Application web pour la gestion d'une pharmacie (médicaments, stock, ventes...)
 
  Réalisé par :
 - Salma El Khattabi
-- Hiba Rzzzag
+- Hiba Razzag
